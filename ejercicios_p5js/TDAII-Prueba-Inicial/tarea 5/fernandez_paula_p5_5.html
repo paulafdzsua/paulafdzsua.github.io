@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 5 - Mi creación estática</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+  createCanvas(400,400);
+  background(220);
+
+// cielo
+ strokeWeight()
+ background(146,197,252);
+ 
+// barco
+ fill(128,50,20)
+ strokeWeight(2)
+ arc(200,250,250,200,0,PI);
+
+ fill(0,128,128)
+ triangle(100,120,180,200,100,200)
+
+ strokeWeight(4) 
+ line(100,120,100,250)
+ strokeWeight(2) 
+ line(75,250,325,250)
+
+// Mar
+ fill(0,0,128)
+ strokeWeight()
+ rect(0,300,400,100)
+
+// olas 
+ fill(146,197,252)
+ strokeWeight(0) 
+ circle(40,300,40);
+
+ fill(128,50,20)
+ circle(120,300,40);
+ circle(200,300,40);
+ circle(280,300,40);
+ fill(146,197,252)
+ circle(360,300,40);
+
+ fill(0,0,128)
+ circle(0,300,40);
+ circle(80,300,40);
+ circle(160,300,40);
+ circle(240,300,40);
+ circle(320,300,40);
+ circle(400,300,40);
+
+// sol
+  fill(255,255,102)
+  strokeWeight(0)
+  circle(0,0,200);
+
+// Peces
+ fill(255,51,102)
+ strokeWeight(1)
+ triangle(100,350,80,340,80,360);
+ ellipse(100,350,30,20);
+ fill(0)
+ circle(105,347,5);
+ 
+ fill(153,0,204)
+ strokeWeight(1)
+ triangle(390,350,390,370,370,360);
+ ellipse(370,360,30,20);
+ fill(0)
+ circle(365,357,5);
+
+// Personas
+ fill(255,204,153)
+ strokeWeight(1) 
+ circle(210,180,40);
+
+ strokeWeight(2)
+ line(220,220,250,240)
+ line(200,220,172,240)
+
+ fill(255,0,51)
+ strokeWeight(1)
+ triangle(210,200,180,250,240,250);
+
+ fill(0)
+ circle(205,180,5);
+ circle(215,180,5);
+ strokeWeight(1) 
+ fill(255,204,153)
+ arc(210,187,10,15,0,PI);
+
+ strokeWeight(1) 
+ circle(285,180,40);
+ 
+ strokeWeight(2)
+ line(305,220,320,240)
+ line(250,240,265,220)
+ 
+ fill(102,153,51)
+ strokeWeight(1)
+ rect(265,200,40,50);
+
+ fill(0)
+ circle(280,180,5);
+ circle(290,180,5);
+ strokeWeight(1) 
+ fill(255,204,153)
+ arc(285,187,10,15,0,PI);
+
+
+ 
+
+
+
+}
+</script>
+</body>
+</html>
