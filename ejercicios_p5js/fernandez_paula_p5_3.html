@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 3 - Figuras y rellenos</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+  createCanvas(400, 400);
+  background(200); 
+
+
+  // 1. Rectángulo, prado
+  fill(100,255,0);
+  rect(0, 350, 400, 50);
+
+  // 2. Casa
+  fill(255,255,204);
+  rect(100, 200, 200, 150);
+
+  // 3. Puerta 
+  fill(102,51,0);
+  stroke(50,60,0)
+  strokeWeight(5)
+  rect(175, 280, 50, 70);
+
+  fill(255,255,0);
+  noStroke()
+  rect(210, 320, 7, 7);
+
+  // 4. Ventanas
+  fill(51,153,255);
+  strokeWeight(4)
+  stroke(51,0,0)
+  rect(120, 230, 40,40);
+  rect(240, 230, 40,40);
+
+  line(140,230,140,270)
+  line(120,250,160,250)
+
+  line(260,230,260,270)
+  line(240,250,280,250)
+
+  // 5. Tejado
+  fill(200,0,0);
+  strokeWeight(1)
+  triangle(200, 100, 50, 200, 350, 200);
+
+
+
+
+
+
+
+
+  
+}
+</script>
+</body>
+</html>
+

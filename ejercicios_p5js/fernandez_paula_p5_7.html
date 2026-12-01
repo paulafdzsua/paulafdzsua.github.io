@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)file:///C:/Users/Usuario/Downloads/fernandezsuarez_paula_p5_7.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <title>Práctica 7 - Posiciones y tamaños adaptables</title>
+  <script src="./fernandezsuares__paula_files/p5.min.js.descarga"></script>
+</head>
+<body>
+<script>
+function setup() {
+  // Tamaño final solicitado. También funciona con createCanvas(300, 200).
+  createCanvas(600, 400);
+  background(255);
+
+  // Variables derivadas del lienzo.
+  let centroX = width / 2;
+  let centroY = height / 2;
+  let diametro = height * 0.45;
+  let separacionOjos = diametro * 0.17;
+  let diametroOjo = diametro * 0.17;
+  let posicionOjosY = centroY - diametro * 0.17;
+  let anchoBoca = diametro * 0.45;
+  let altoBoca = diametro * 0.50;
+  let posicionBocaY = centroY + diametro * 0.12;
+
+  // Cabeza: centro y diámetro proporcionales al lienzo.
+  stroke(40);
+  strokeWeight(diametro * 0.018);
+  fill(255, 255, 0);
+  circle(centroX, centroY, diametro);
+
+  // Cejas: pequeños arcos situados encima de cada ojo.
+  noFill();
+  stroke(40);
+  strokeWeight(diametro * 0.018);
+  arc(centroX - separacionOjos, posicionOjosY - diametroOjo * 0.85,
+      diametroOjo * 1.8, diametroOjo * 0.9, PI, TWO_PI);
+  arc(centroX + separacionOjos, posicionOjosY - diametroOjo * 0.85,
+      diametroOjo * 1.8, diametroOjo * 0.9, PI, TWO_PI);
+
+  // Ojo izquierdo: posición y tamaño calculados a partir de la cabeza.
+  noStroke();
+  fill(0);
+  circle(centroX - separacionOjos, posicionOjosY, diametroOjo);
+
+  // Ojo derecho: mantiene la simetría respecto al centro.
+  circle(centroX + separacionOjos, posicionOjosY, diametroOjo);
+
+  // Sonrisa: posición y dimensiones proporcionales al diámetro de la cara.
+  noFill();
+  stroke(40);
+  strokeWeight(diametro * 0.018);
+  arc(centroX, posicionBocaY, anchoBoca, altoBoca, 0, PI);
+}
+</script>
+
+
+<main><canvas id="defaultCanvas0" class="p5Canvas" width="600" height="400" style="width: 600px; height: 400px;"></canvas></main></body></html>
