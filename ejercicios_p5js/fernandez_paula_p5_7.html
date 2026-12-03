@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<!-- saved from url=(0066)file:///C:/Users/Usuario/Downloads/fernandezsuarez_paula_p5_7.html -->
-<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  
-  <title>Práctica 7 - Posiciones y tamaños adaptables</title>
-  <script src="./fernandezsuares__paula_files/p5.min.js.descarga"></script>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 7 - Cara adaptable</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
 </head>
 <body>
 <script>
@@ -12,47 +12,51 @@ function setup() {
   createCanvas(600, 400);
   background(255);
 
-  // Variables derivadas del lienzo.
+  // Variables derivadas del tamaño del lienzo.
   let centroX = width / 2;
   let centroY = height / 2;
-  let diametro = height * 0.45;
-  let separacionOjos = diametro * 0.17;
-  let diametroOjo = diametro * 0.17;
-  let posicionOjosY = centroY - diametro * 0.17;
-  let anchoBoca = diametro * 0.45;
-  let altoBoca = diametro * 0.50;
-  let posicionBocaY = centroY + diametro * 0.12;
+  let diametro = height * 0.70;
+  let separacionOjos = diametro * 0.167;
+  let diametroOjos = diametro * 0.167;
+  let anchoCejas = diametro * 0.19;
+  let altoCejas = diametro * 0.10;
 
-  // Cabeza: centro y diámetro proporcionales al lienzo.
+  // Cara: el centro y el diámetro se adaptan al lienzo.
   stroke(40);
-  strokeWeight(diametro * 0.018);
+  strokeWeight(diametro * 0.017);
   fill(255, 255, 0);
   circle(centroX, centroY, diametro);
 
-  // Cejas: pequeños arcos situados encima de cada ojo.
-  noFill();
-  stroke(40);
-  strokeWeight(diametro * 0.018);
-  arc(centroX - separacionOjos, posicionOjosY - diametroOjo * 0.85,
-      diametroOjo * 1.8, diametroOjo * 0.9, PI, TWO_PI);
-  arc(centroX + separacionOjos, posicionOjosY - diametroOjo * 0.85,
-      diametroOjo * 1.8, diametroOjo * 0.9, PI, TWO_PI);
-
-  // Ojo izquierdo: posición y tamaño calculados a partir de la cabeza.
+  // Ojos: posiciones y tamaños proporcionales a la cara.
   noStroke();
   fill(0);
-  circle(centroX - separacionOjos, posicionOjosY, diametroOjo);
+  circle(centroX - separacionOjos,
+         centroY - diametro * 0.167,
+         diametroOjos);
+  circle(centroX + separacionOjos,
+         centroY - diametro * 0.167,
+         diametroOjos);
 
-  // Ojo derecho: mantiene la simetría respecto al centro.
-  circle(centroX + separacionOjos, posicionOjosY, diametroOjo);
-
-  // Sonrisa: posición y dimensiones proporcionales al diámetro de la cara.
+  // Cejas: dos arcos situados encima de cada ojo.
   noFill();
   stroke(40);
   strokeWeight(diametro * 0.018);
-  arc(centroX, posicionBocaY, anchoBoca, altoBoca, 0, PI);
+  arc(centroX - separacionOjos,
+      centroY - diametro * 0.29,
+      anchoCejas, altoCejas,
+      PI, TWO_PI);
+  arc(centroX + separacionOjos,
+      centroY - diametro * 0.29,
+      anchoCejas, altoCejas,
+      PI, TWO_PI);
+
+  // Sonrisa: posición, ancho y alto dependen del diámetro de la cara.
+  arc(centroX,
+      centroY + diametro * 0.111,
+      diametro * 0.444,
+      diametro * 0.50,
+      0, PI);
 }
 </script>
-
-
-<main><canvas id="defaultCanvas0" class="p5Canvas" width="600" height="400" style="width: 600px; height: 400px;"></canvas></main></body></html>
+</body>
+</html>
